@@ -1,0 +1,70 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>多页原理图审阅</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eff3f4;color:#193444;font:14px 'Microsoft YaHei',sans-serif}body,main{height:100vh;overflow:hidden}
+header,nav{display:flex;align-items:center;gap:12px}header{height:64px;background:#123445;color:#fff;padding:0 20px}header small{margin-left:auto;color:#ffd99b}header b{font-size:18px}main{display:grid;grid-template-columns:240px minmax(280px,1fr) 248px;height:calc(100vh - 64px)}
+aside{overflow:auto;background:#fff;padding:14px;border-right:1px solid #dae4e3}section{min-width:0;display:flex;flex-direction:column}
+nav{min-height:54px;padding:6px 12px;flex-wrap:wrap}nav strong{flex:1}
+button,input{font:inherit;font-size:13px;color:inherit;cursor:pointer;border:1px solid #d6e2e1;border-radius:5px;background:white;padding:6px 9px}
+button:hover,.active{background:#ddf4ef;color:#006950}aside button{width:100%;text-align:left;padding:9px;margin-bottom:5px;overflow-wrap:anywhere}
+h4{color:#47707a;font-size:12px;margin:12px 0;letter-spacing:.07em}p{overflow-wrap:anywhere;line-height:1.7;font-size:13px}
+#viewport{overflow:auto;flex:1;padding:10px 14px 45px}#board{box-shadow:0 3px 9px #25373724}svg{display:block;width:100%;height:auto}
+svg g[data-net],svg g[data-part]{cursor:pointer}.focus path,.focus rect,.focus text,g[data-net]:hover path{stroke:#e16410!important;stroke-width:1.9!important}.focus text{stroke-width:.25!important;fill:#d94900!important}
+input{width:100%;margin:4px 0 10px}small{color:#62787f;line-height:1.7}.warn{background:#fff6e7;color:#905513}.pending{color:#8b6b5c}
+@media(max-width:1050px){main{grid-template-columns:178px minmax(260px,1fr) 185px}aside{padding:8px}}
+</style><header><b id="name"></b><span id="stats"></span><small id="state"></small></header>
+<main><aside><h4>功能页</h4><div id="tree"></div></aside><section>
+<nav><strong id="heading"></strong><button id="less">−</button><button id="reset">适宽</button><button id="more">＋</button><button id="clear">取消高亮</button></nav>
+<div id="viewport"><div id="board"></div></div></section>
+<aside><h4>查找器件或网络</h4><input id="query" placeholder="位号、引脚网名"><div id="detail"></div></aside></main>
+<script>
+const data=/*PAYLOAD*/, el=id=>document.getElementById(id),v=data.inventory,detail=el('detail'),sheet=el('board')
+el('name').textContent=data.title
+el('stats').textContent=v.pages+' / '+Object.keys(data.pages).length+' 页 · '+v.symbols+' 个符号 · '+v.pins+' 脚 · '+v.nets+' 网'
+el('state').textContent=(data.status==='partial_pass'?'部分范围通过':'全板离线通过')+' · 未实绘'
+let shown,zoom=1
+function add(where,tag,txt,fn=null,cls=''){let node=document.createElement(tag);node.textContent=txt;node.className=cls;if(fn)node.onclick=fn;where.append(node);return node}
+const row=(s,fn,cls)=>add(detail,'button',s,fn,cls),title=s=>add(detail,'h4',s),note=s=>add(detail,'p',s)
+function fit(delta=0){zoom=delta?Math.max(.5,Math.min(5,zoom+delta)):1;sheet.style.width=zoom*100+'%'}
+function light(kind,key){sheet.querySelectorAll('g').forEach(g=>g.classList.toggle('focus',g.dataset[kind]===key))}
+function net(n){
+ light('net',n);detail.replaceChildren();title('电气网络');note(n)
+ for(let p of data.links[n]||[])row(p+' · '+data.pages[p].title,()=>{go(p);net(n)})
+ if(data.outside[n])note('本次范围之外 '+data.outside[n].join('、'))
+ for(let [f,items] of Object.entries(data.families))if(items.includes(n)){title('信号组  '+f);for(let m of items)row(m,()=>net(m))}
+ title('物理端子')
+ for(let [k,a] of Object.entries(data.parts)){
+ let ps=Object.keys(a.pins).filter(q=>a.pins[q]===n)
+ if(ps.length)row(a.page+'   '+k+' · '+ps.join(', '),()=>{go(a.page);part(k)})}}
+function part(k){let a=data.parts[k];if(!a)return
+ light('part',k);detail.replaceChildren();title('符号单元');note(k+' · '+a.unit+' · '+a.model)
+ if(data.owners[k]){note('供电脚 '+data.owners[k]);let alt=data.reasons[k]?.alternatives;if(alt)note('推测归属 · 按供电域和引脚负载分配。候选 '+alt.join('、'))}
+ title('同一物理封装')
+ for(let [q,r] of Object.entries(data.parts))if(q.split('@')[0]===k.split('@')[0])row(r.page+' · '+q,()=>{go(r.page);part(q)})
+ title('引脚 / 网络')
+ for(let [pin,n] of Object.entries(a.pins))row(pin+'   '+n,()=>{if(!n.startsWith('!'))net(n)})}
+function go(p,option=null){
+ shown=p;detail.replaceChildren();fit();el('viewport').scrollTo(0,0);el('heading').textContent=p+'  '+data.pages[p].title
+ el('tree').replaceChildren()
+ for(let [z,t] of Object.entries(data.pages))add(el('tree'),'button',z+' · '+t.title+'  '+(data.scores[z]?.paper|| (data.failed[z]?'受阻':'待绘')),()=>go(z),z===p?'active':!data.sheets[z]?'pending':'')
+ sheet.innerHTML=option?.svg||data.sheets[p]||''
+ if(!data.sheets[p]){title('未绘制');note(data.failed[p]||'未纳入本轮，保留跨页接口')}
+ else {let s=option?.score||data.scores[p].score;title('实线与标识');note(s[0]+' 个无接点交叉 · '+s[1]+' 个可见网名 · '+s[2]+' 个折弯')
+ note('点击图中的器件或导线，可查看相关单元和跨页端子。')}
+ if(data.variants[p]?.length){
+ title('通过检查的候选')
+ row('默认 · '+data.scores[p].score.join(' / '),()=>go(p),option?'':'active')
+ for(let a of data.variants[p])row('候选 '+a.index+' · '+a.score.join(' / '),()=>go(p,a),option===a?'active':'')
+ note('依次比较交叉、标识、折弯和线长。切换仅供审阅。')}
+ for(let c of (option?.cross||data.cross.filter(c=>c.page===p)))row(c.nets.join(' × ')+'   '+c.point.join(','),()=>{
+ let svg=sheet.querySelector('svg'),q=document.createElementNS(svg.namespaceURI,'circle')
+ q.setAttribute('cx',c.point[0]);q.setAttribute('cy',-c.point[1]);q.setAttribute('fill','none');q.setAttribute('stroke','#e66320');q.setAttribute('r',9);svg.append(q);q.scrollIntoView({block:'center',inline:'center'})})
+ title('归属与分页')
+ for(let [why,k,target] of data.warnings)if(data.parts[k]?.page===p)row(why+' · '+k+' → '+target,()=>part(k),'warn')
+ title('本页单元')
+ for(let k of data.assignment[p])row(k+'   '+data.parts[k].model,()=>part(k))}
+sheet.onclick=e=>{let g=e.target.closest('g[data-net],g[data-part]');if(g)g.dataset.net?net(g.dataset.net):part(g.dataset.part)}
+el('query').oninput=e=>{let s=e.target.value.trim().toUpperCase();if(!s)return go(shown);detail.replaceChildren()
+ for(let k of Object.keys(data.parts))if(k.toUpperCase().includes(s))row(k,()=>{go(data.parts[k].page);part(k)})
+ for(let n of Object.keys(data.links))if(n.toUpperCase().includes(s))row(n,()=>net(n))}
+el('more').onclick=()=>fit(.5);el('less').onclick=()=>fit(-.5);el('reset').onclick=()=>fit();el('clear').onclick=()=>go(shown)
+go(data.pages[location.hash.slice(1)]?location.hash.slice(1):Object.keys(data.sheets)[0])
+</script></html>

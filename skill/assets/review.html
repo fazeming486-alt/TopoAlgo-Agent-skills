@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>离线原理图审阅 · EDA AI Harness</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#193850;font:14px/1.65 system-ui,'Microsoft YaHei',sans-serif}
+header{background:#132f43;padding:15px 3vw;color:#fff;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+b{font-size:16px}header span{font-size:13px;color:#bcd7d1}nav{display:flex;gap:5px;margin:12px 3vw;flex-wrap:wrap}
+button,select{padding:6px 12px;border:1px solid #ccd7d6;border-radius:5px;color:inherit;background:white;font:inherit;cursor:pointer}
+button:hover,select:hover{border-color:#087557}button[aria-pressed=true]{background:#10644f;color:white;border-color:#10644f}
+article{margin:0 3vw 2vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,19vw);gap:16px}
+main,aside{border:1px solid #dce5e4;border-radius:8px;background:white;min-width:0}
+section{display:flex;align-items:center;gap:7px;padding:10px 14px;flex-wrap:wrap;border-bottom:1px solid #dce5e4}
+section b{margin-right:auto}section button{padding:4px 10px}select{max-width:150px}
+#canvas{height:calc(100vh - 201px);min-height:405px;overflow:auto;background:#fffefa}
+svg{display:block}g.net{cursor:pointer}g.net.pick path{stroke:#c04b0f;stroke-width:2.5}g.net.pick circle{fill:#c04b0f}
+aside{padding:17px 17px 12px;max-height:calc(100vh - 140px);overflow:auto}h2{font-size:16px;margin:12px 0 4px}aside>h2:first-child{margin-top:0}
+#stats{display:grid;grid-template-columns:1fr 1fr;gap:6px}strong{font-size:20px;display:block;color:#10644f}a{color:#006851}
+p{margin:4px 0 9px;overflow-wrap:anywhere}#warning{color:#984b17}#details{font:13px/1.7 Consolas,monospace;white-space:pre-wrap;color:#365965}
+@media(max-width:900px){article{grid-template-columns:1fr}#canvas{height:64vh}aside{max-height:none}}
+.ownership{cursor:pointer}.ownership:hover rect,g.chosen rect{stroke:#c34114;stroke-width:1.9}
+.net path.hot{stroke:#bc3f10;stroke-width:2.2}
+aside select{width:100%;max-width:none}#candidates{width:auto}
+#status{color:#93431b;font-size:13px}#legend{font-size:13px;white-space:pre-line}
+#candidateNote{border-left:3px solid #58a696;font-size:13px;padding-left:8px}
+#details{font-size:12px;overflow-wrap:anywhere}
+</style>
+<header><b>EDA AI Harness　/　离线审图</b><span>v7　∣　按实测端子与本体绘制，符号和文字近似。未接入编辑器或执行原生 DRC。</span></header>
+<nav id="choices" aria-label="选择电路"></nav>
+<article><main>
+<section><b id="title"></b><select id="candidates" aria-label="切换候选"></select><select id="network" aria-label="突出网络"></select>
+<button id="sheet">整张图纸</button><button id="minus" aria-label="缩小">−</button><button id="zoom">100%</button><button id="plus" aria-label="放大">＋</button></section>
+<div id="canvas"></div></main>
+<aside><h2 id="paper"></h2><div id="stats"></div><p id="candidateNote"></p><h2>路径与问题定位</h2><select id="focus" aria-label="图面高亮"></select>
+<p id="legend"></p><p id="status"></p><h2>审图提示</h2><p id="warning"></p>
+<h2>网络与物理脚</h2><p id="pins"></p>
+<h2>功能区与算法</h2><div id="details"></div>
+<h2>复核文件</h2><div id="links"></div></aside></article>
+<script>
+const cases=/*DATA*/;
+const single=cases.length===1;
+if(single){eliminateNav()}
+function eliminateNav(){document.getElementById('choices').style.display='none';document.querySelector('article').style.marginTop='16px'}
+const el=id=>document.getElementById(id),canvas=el('canvas'),net=el('network');
+let row,full=false,size=1,active;
+function clean(){
+ canvas.querySelectorAll('.hot,.chosen,.pick').forEach(n=>n.classList.remove('hot','chosen','pick'));
+ canvas.querySelectorAll('.issue').forEach(n=>n.remove());
+ el('legend').textContent='';
+}
+function spotlight(key){
+ highlight('');
+ el('focus').value=key;
+ if(!active||!key)return;
+ const r=active.reading;
+ function paint(nets,z){
+  for(const g of canvas.querySelectorAll('.net')){
+   if(nets.includes(g.firstElementChild.textContent)){
+    for(const path of g.querySelectorAll('path'))if(!z||z===path.dataset.zone)path.classList.add('hot')
+   }
+  }
+ }
+ function ring(pt){
+  const c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+  for(const [k,v] of Object.entries({class:'issue',cx:pt[0],cy:-pt[1],r:7,stroke:'#d15916','stroke-width':1.8,fill:'#facc1538'}))c.setAttribute(k,v);
+  canvas.querySelector('svg').append(c)
+ }
+ let info='';
+ if(key==='main'){paint(r.main);info='主路径相关网络　'+r.main.join(' · ')}
+ if(key.startsWith('loop')){
+  const t=r.feedback[+key.slice(4)];paint(t.nets,t.zone);info='反馈端 '+t.core+'　'+t.nets.join(' · ');
+ }
+ if(key==='cross'){
+  for(const site of r.crossings)ring(site.point);
+  info=r.crossings.map(s=>s.nets.join(' × ')+'  ('+s.point.join(', ')+')').join('\n');
+ }
+ if(key.startsWith('split')){
+  const t=r.split[+key.slice(5)];paint([t.net],t.zone);
+  info=t.net+' · '+t.count+' 个物理线岛\n'+row.inventory.exceptions.filter(e=>e[0]===t.zone&&e[1]===t.net).map(e=>e[2]).join(' ');
+ }
+ if(key.startsWith('owner')){
+  const ref=key.slice(5),d=row.analysis.ownership[ref];
+  const pin=d.owner?.split('__')[0].split('.')[0];
+  for(const g of canvas.querySelectorAll('g[data-ref]'))if([pin,ref].includes(g.dataset.ref))g.classList.add('chosen');
+  const names={inferred:'推测归属',confirmed:'已确认',topology:'拓扑确定',unresolved:'未指定'};
+  info=ref+'　'+names[d.status]+'　'+(d.owner||'')+'\n'+d.reason+(d.alternatives.length?'\n其他候选　'+d.alternatives.join(' · '):'')
+ }
+ if(key.startsWith('zone')){
+  const k=key.slice(4);const [a,b,x,y]=active.frames[k].rect;
+  const q=document.createElementNS('http://www.w3.org/2000/svg','rect');
+  for(const [prop,v] of Object.entries({class:'issue',x:a,y:-y,width:x-a,height:y-b,stroke:'#c07621','stroke-width':2,fill:'none'}))q.setAttribute(prop,v);
+  canvas.querySelector('svg').append(q);info=active.frames[k].title+'　'+Object.values(row.analysis.zones)[+k.slice(1)-1].join(' ')
+ }
+ el('legend').textContent=info;
+}
+function choices(){
+ const s=el('focus');s.replaceChildren(new Option('选择结构或问题',''));
+ if(!active)return;
+ const r=active.reading;
+ const add=(a,b)=>s.add(new Option(a,b));
+ if(r.main.length)add('主路径','main');
+ r.feedback.forEach((t,i)=>add('反馈 · '+t.core,'loop'+i));
+ if(r.crossings.length)add('无接点交叉 · '+r.crossings.length,'cross');
+ r.split.forEach((t,i)=>add('线岛 · '+t.net+' / '+t.zone,'split'+i));
+ for(const k of Object.keys(active.frames))add(active.frames[k].title,'zone'+k);
+ for(const [k,v]of Object.entries(row.analysis.ownership))add((v.status==='inferred'?'推测 · ':'外围 · ')+k+' → '+(v.owner||'未指定'),'owner'+k);
+ for(const n of canvas.querySelectorAll('.ownership'))n.onclick=()=>spotlight('owner'+n.dataset.ref);
+ const terms={extraIslands:'额外线岛',visualWarnings:'图面警告',markers:'标记数',crossings:'交叉数',turns:'折弯',pageOrderAndBalance:'页面排布',feedbackLength:'反馈长度',ownedPinDistance:'外围距离',length:'导线长度',peakDensity:'局部密度',flowReversals:'回折数',parallelExcess:'平行绕线',loopCrossings:'反馈交叉',inconsistentChannels:'通道一致性',exceptions:'分离说明',negativeFill:'空间利用率',channelDeviation:'通道差异'};
+ const win=row.candidates.find(t=>t.id===row.selected);
+ function diff(t){
+   const k=t.decision;
+   return k==='stable tie'?'指标相同':(terms[k]||k)+' '+win.rank[k]+' / '+t.rank[k];
+ }
+ el('candidateNote').textContent=(win===active?(row.manual?'手选候选 ':'当前推荐 ')+win.id+'　'+row.candidates.filter(t=>t!==win).slice(0,2).map(t=>'对比 '+t.id+' · '+diff(t)).join('，'):('已选 '+win.id+' / 对比 '+active.id+'　'+diff(active)));
+ el('status').textContent=row.analysis.inferred.length?'有 '+row.analysis.inferred.length+' 项推测归属。点击图面橙色标记查看。':'';
+ el('stats').lastChild.firstChild.textContent=r.crossings.length;
+ el('details').textContent=Object.values(active.frames).map(f=>f.title).join('\n')+'\n'+row.analysis.structures.length+' 个局部结构 · '+r.feedback.length+' 条反馈\n'+active.interfaces.map(x=>x.net+'　'+({'joined':'已直连','no clear corridor':'缺少直连净空','too far':'间距过大','rejected by audit':'直连未通过复核'}[x.decision]||x.decision)).join('\n');
+ el('links').children[1].href=(single?'../':row.id+'/'+row.run+'/')+'output/candidate-'+active.id+'.json';
+}
+el('focus').onchange=()=>spotlight(el('focus').value);
+el('candidates').onchange=()=>{active=row.candidates[+el('candidates').value];draw()};
+function highlight(n){
+ clean();el('focus').value='';net.value=n;
+ canvas.querySelectorAll('.net').forEach(g=>g.classList.toggle('pick',g.firstElementChild.textContent===n));
+ const pins=[];
+ for(const [ref,entry] of Object.entries(row.input.parts)){
+   const table=entry.length===3?{1:entry[1],2:entry[2]}:entry[1];
+   for(const [num,v] of Object.entries(table))if(v===n)pins.push(ref+'.'+num);
+ }
+ el('pins').textContent=n?n+'　'+pins.join('  '):'点击导线或在上方选择网络。悬停在引脚上可以查看端子名称。';
+}
+function scale(s){
+ size=Math.max(1,Math.min(5,s));const fig=canvas.querySelector('svg');
+ fig.style.width=fig.style.height=(100*size)+'%';el('zoom').textContent=Math.round(size*100)+'%';
+}
+function draw(){
+ const last=net.value;
+ const mode=full?'sheet':'preview';const before=el('focus').value;
+ canvas.innerHTML=active?.[mode]||row[mode];
+ canvas.scrollTo(0,0);
+ scale(1);
+ el('sheet').textContent=full?'聚焦电路':'整张图纸';
+ net.replaceChildren(new Option('全部网络',''));
+ canvas.querySelectorAll('.net').forEach(g=>{
+  const n=g.firstElementChild.textContent;net.add(new Option(n,n));g.onclick=()=>highlight(n===net.value?'':n);
+ });
+ choices();net.value=last;highlight(net.value);
+ if(before&&Array.from(el('focus').options).some(t=>t.value===before))spotlight(before);
+}
+function choose(r){
+ row=r;full=false;net.value='';el('focus').value='';
+ active=r.candidates?.find(t=>t.id===r.selected);el('candidates').hidden=!active;
+ el('candidates').replaceChildren(...(r.candidates||[]).map(t=>new Option('候选 '+t.id+(t===active?' ✓':''),t.id)));
+ el('candidates').value=r.selected;
+ const i=r.inventory;el('title').textContent=r.title;
+ Array.from(el('choices').children).forEach(b=>b.setAttribute('aria-pressed',String(r.short===b.textContent)));
+ el('paper').textContent=r.paper+' · 离线复核通过';
+ el('stats').replaceChildren();
+ for(const [label,num] of Object.entries({'物理器件':i.parts,'物理引脚':i.pins,'全部网络':i.nets,'其中匿名网':i.anonymous,'明确 NC':i.nc,'无接点交叉':i.crossings})){
+  const p=document.createElement('div'),strong=document.createElement('strong');strong.textContent=num;p.append(strong,label);el('stats').append(p);
+ }
+ el('warning').textContent=Array.from(new Set(i.exceptions.map(e=>({'Returns separated by signal pins and supply banks':'信号脚和供电组分隔了回流路径。','Reference pin separated from decoupling by supply lead':'供电引线隔开了参考端和去耦支路。','Separate bypass returns on opposite supply pins':'两侧供电脚分别就近回流。'}[e[2]]||e[2])))).join(' ')||'复核主路径、回流、文字及专属外围。离线核对仅针对输入电路和计算图面。';
+ el('details').textContent=Object.entries(r.algorithms).map(([z,a])=>z+'  /  '+a).join('\n');
+ el('links').replaceChildren();
+ const path=single?'../':r.id+'/'+r.run+'/';
+ for(const [label,file] of [['输入',path+'circuit.json'],['图面',path+'output/drawing.json'],['选法',path+'recognition.json'],['候选',path+'output/candidates.json'],['图纸',path+'output/sheet.svg'],['分析',path+'analysis.json']]){
+  const a=document.createElement('a');a.href=file;a.target='_blank';a.rel='noopener';a.textContent=label;el('links').append(a,'　')
+ }
+ draw();if(!single)history.replaceState(null,'','#'+r.id);
+}
+for(const r of cases){const b=document.createElement('button');b.textContent=r.short;b.onclick=()=>choose(r);el('choices').append(b)}
+net.onchange=()=>highlight(net.value);el('sheet').onclick=()=>{full=!full;draw()};
+el('zoom').onclick=()=>scale(1);el('minus').onclick=()=>scale(size-.5);el('plus').onclick=()=>scale(size+.5);
+choose(cases.find(r=>r.id===location.hash.slice(1))||cases[0]);
+</script></html>

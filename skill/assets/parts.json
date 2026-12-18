@@ -1,0 +1,4646 @@
+{
+  "format": "schematic.parts/1",
+  "sha256": "dd8df700be171618fd8b3cf8b43dfd7ca6ee01f4154a09b1f51f8e963eed387f",
+  "parts": {
+    "C1017": {
+      "code": "C1017",
+      "model": "GZ2012D601TF",
+      "footprint": "L0805",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "9d3912d732144016bbdae90a9c1eaccd",
+      "value": "",
+      "kind": "L",
+      "units": [
+        {
+          "unit": "GZ2012D601TF.1",
+          "bbox": {
+            "minX": -17.379,
+            "minY": -0.45001,
+            "maxX": 17.1692,
+            "maxY": 4.85951
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            51,
+            8
+          ]
+        }
+      ]
+    },
+    "C13167": {
+      "code": "C13167",
+      "model": "0603WAF2701T5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "3b80d1d9d0424f5ba75fba854b5f469d",
+      "value": "2.7kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF2701T5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            19,
+            8
+          ]
+        }
+      ]
+    },
+    "C138021": {
+      "code": "C138021",
+      "model": "RC0402FR-0727RL",
+      "footprint": "R0402",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "59df2a2debe74d84963a5b184c2358d4",
+      "value": "27Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "RC0402FR-0727RL.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            14,
+            8
+          ]
+        }
+      ]
+    },
+    "C140028": {
+      "code": "C140028",
+      "model": "RS-06L3R30FT",
+      "footprint": "R1206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "d881062af18843eb88ce8a9cea030ff5",
+      "value": "3.3Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "RS-06K3R30FT.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            15,
+            8
+          ]
+        }
+      ]
+    },
+    "C14663": {
+      "code": "C14663",
+      "model": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "96b39256cc3f4d80bd3b503deb4f3328",
+      "value": "100nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CC0603KRX7R9BB104.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            7
+          ]
+        }
+      ]
+    },
+    "C15195": {
+      "code": "C15195",
+      "model": "CL05B103KB5NNNC",
+      "footprint": "C0402",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "8336204f19ca418294856efd9d6f6580",
+      "value": "10nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL05B103KB5NNNC.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            16,
+            8
+          ]
+        }
+      ]
+    },
+    "C15849": {
+      "code": "C15849",
+      "model": "CL10A105KB8NNNC",
+      "footprint": "C0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "f4744ff7405a46a48e360c2c6fadeca3",
+      "value": "1uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL10A105KB8NNNC.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            13,
+            8
+          ]
+        }
+      ]
+    },
+    "C1622": {
+      "code": "C1622",
+      "model": "CL10B473KB8NNNC",
+      "footprint": "C0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "ed3e2032cdfe4c688efeae34aa292a1d",
+      "value": "47nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL10B473KB8NNNC.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            16,
+            8
+          ]
+        }
+      ]
+    },
+    "C1653": {
+      "code": "C1653",
+      "model": "CL10C220JB8NNNC",
+      "footprint": "C0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "ad1b2fdc99ef4ce998dd40fce460c2d4",
+      "value": "22pF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "pid8a0e77bacb214e",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            14,
+            7
+          ]
+        }
+      ]
+    },
+    "C167206": {
+      "code": "C167206",
+      "model": "FXL0420-2R2-M",
+      "footprint": "IND-SMD_L4.4-W4.2",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "235fe1411dd644e688b4fc00afdc5c09",
+      "value": "2.2uH",
+      "kind": "L",
+      "units": [
+        {
+          "unit": "FXL0420-2R2-M.1",
+          "bbox": {
+            "minX": -17.38211,
+            "minY": -0.44532,
+            "maxX": 17.16408,
+            "maxY": 4.8329
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            19,
+            8
+          ]
+        }
+      ]
+    },
+    "C17415": {
+      "code": "C17415",
+      "model": "0805W8F100JT5E",
+      "footprint": "R0805_NEW",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "4f27b59402db4e48a430cb9c010cd963",
+      "value": "10Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0805W8F100JT5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            14,
+            8
+          ]
+        }
+      ]
+    },
+    "C17521": {
+      "code": "C17521",
+      "model": "0805W8F220KT5E",
+      "footprint": "R0805",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "2342b292580541a4b0faf3d2e6fcc670",
+      "value": "2.2Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0805W8F220KT5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            15,
+            8
+          ]
+        }
+      ]
+    },
+    "C1848": {
+      "code": "C1848",
+      "model": "CL31B105KBHNNNE",
+      "footprint": "C1206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "3abf0e9265894c698022743976b9eb46",
+      "value": "1uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL31B105KBHNNNE.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            13,
+            8
+          ]
+        }
+      ]
+    },
+    "C190095": {
+      "code": "C190095",
+      "model": "RT0402BRD0710KL",
+      "footprint": "R0402",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "8daca20403cf4f5e8f090362f0a3fe23",
+      "value": "10kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "RT0402BRD0710KL.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C20069125": {
+      "code": "C20069125",
+      "model": "S8050",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.3-BR",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "f714063fa18048f2956344f6558686ce",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "S8050_C20069125.1",
+          "bbox": {
+            "minX": -0.5,
+            "minY": -10.5,
+            "maxX": 10.5,
+            "maxY": 10.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "B",
+              "x": -10,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "E",
+              "x": 10,
+              "y": -20,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "C",
+              "x": 10,
+              "y": 20,
+              "rotation": 90
+            }
+          ],
+          "nameSize": [
+            21,
+            8
+          ]
+        }
+      ]
+    },
+    "C208090": {
+      "code": "C208090",
+      "model": "FXC0630-R47M",
+      "footprint": "IND-SMD_L7.8-W7.0_FXC0630",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "bd1cae404d5e41d0b226ac13656045db",
+      "value": "470nH",
+      "kind": "L",
+      "units": [
+        {
+          "unit": "FXC0630-R47M.1",
+          "bbox": {
+            "minX": -17.38211,
+            "minY": -0.44532,
+            "maxX": 17.16408,
+            "maxY": 4.8329
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            51,
+            8
+          ]
+        }
+      ]
+    },
+    "C21117": {
+      "code": "C21117",
+      "model": "CL10B333KB8NNNC",
+      "footprint": "C0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "700928ed740848e0aa74b9e59ab0a7b3",
+      "value": "33nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL10B333KB8NNNC.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            16,
+            8
+          ]
+        }
+      ]
+    },
+    "C22859": {
+      "code": "C22859",
+      "model": "0603WAF100JT5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "5cb4c73985f54777a122052b348caa70",
+      "value": "10Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF100JT5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            14,
+            8
+          ]
+        }
+      ]
+    },
+    "C22979": {
+      "code": "C22979",
+      "model": "0603WAF330KT5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "3cb8991718964e918098cb71c8aa6f8b",
+      "value": "3.3Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF330KT5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            15,
+            8
+          ]
+        }
+      ]
+    },
+    "C23138": {
+      "code": "C23138",
+      "model": "0603WAF3300T5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "7c80abced0d649bab9903f9c239fa540",
+      "value": "330Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF3300T5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C23164": {
+      "code": "C23164",
+      "model": "0603WAF470KT5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "2c166a500b94421dbaa624b3938f370f",
+      "value": "4.7Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF470KT5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            15,
+            8
+          ]
+        }
+      ]
+    },
+    "C23186": {
+      "code": "C23186",
+      "model": "0603WAF5101T5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "b5d09b57bc354a60b86d6a6308651647",
+      "value": "5.1kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF5101T5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            19,
+            8
+          ]
+        }
+      ]
+    },
+    "C23345": {
+      "code": "C23345",
+      "model": "0603WAF220JT5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "dc350a4449fc446cb76492694e54aa4c",
+      "value": "22Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF220JT5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            14,
+            8
+          ]
+        }
+      ]
+    },
+    "C25077": {
+      "code": "C25077",
+      "model": "0402WGF100JTCE",
+      "footprint": "R0402",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "a1002a7aabe242b48a5d01e2d191523a",
+      "value": "10Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0402WGF100JTCE.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            14,
+            8
+          ]
+        }
+      ]
+    },
+    "C25744": {
+      "code": "C25744",
+      "model": "0402WGF1002TCE",
+      "footprint": "R0402",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+      "value": "10kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0402WGF1002TCE.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C25803": {
+      "code": "C25803",
+      "model": "0603WAF1003T5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "40ff282b3d594c33b798d1707d8406cb",
+      "value": "100kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF1003T5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            18,
+            7
+          ]
+        }
+      ]
+    },
+    "C25804": {
+      "code": "C25804",
+      "model": "0603WAF1002T5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "b948db94476e4027ac8953235755ec96",
+      "value": "10kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF1002T5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C25819": {
+      "code": "C25819",
+      "model": "0603WAF4702T5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "eb537ff4734a4a4099440e2c368dc594",
+      "value": "47kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF4702T5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C2681476": {
+      "code": "C2681476",
+      "model": "TS3425BA",
+      "footprint": "SW-SMD_4P-L4.2-W3.2-P2.15-LS4.6-1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "0336d6185ead44c3b64b95eecae5f197",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "TS3425BA.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -10.5,
+            "maxX": 10.5,
+            "maxY": 10.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "3",
+              "x": -20,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "4",
+              "x": 20,
+              "y": -10,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            34,
+            8
+          ]
+        }
+      ]
+    },
+    "C2765186": {
+      "code": "C2765186",
+      "model": "TYPE-C 16PIN 2MD(073)",
+      "footprint": "USB-C-SMD_TYPE-C-16PIN-2MD-073",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "45fb1c7fbc5b42ebbb9f47d092c4f3dc",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "TYPE-C 16PIN 2MD(073).1",
+          "bbox": {
+            "minX": -25.5,
+            "minY": -65.5,
+            "maxX": 25.5,
+            "maxY": 65.5
+          },
+          "pins": [
+            {
+              "pinNumber": "13",
+              "pinName": "EH",
+              "x": 35,
+              "y": 55,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "14",
+              "pinName": "EH",
+              "x": 35,
+              "y": -55,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "A1B12",
+              "pinName": "GND",
+              "x": -35,
+              "y": 55,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A4B9",
+              "pinName": "VBUS",
+              "x": -35,
+              "y": 45,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A5",
+              "pinName": "CC1",
+              "x": -35,
+              "y": 25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A6",
+              "pinName": "Dp1",
+              "x": -35,
+              "y": 5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A7",
+              "pinName": "Dn1",
+              "x": -35,
+              "y": -5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A8",
+              "pinName": "SBU1",
+              "x": -35,
+              "y": -25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B1A12",
+              "pinName": "GND",
+              "x": -35,
+              "y": -55,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B4A9",
+              "pinName": "VBUS",
+              "x": -35,
+              "y": -45,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B5",
+              "pinName": "CC2",
+              "x": -35,
+              "y": -35,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B6",
+              "pinName": "Dp2",
+              "x": -35,
+              "y": -15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B7",
+              "pinName": "Dn2",
+              "x": -35,
+              "y": 15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B8",
+              "pinName": "SBU2",
+              "x": -35,
+              "y": 35,
+              "rotation": 180
+            }
+          ],
+          "nameSize": [
+            81,
+            8
+          ]
+        }
+      ]
+    },
+    "C28260": {
+      "code": "C28260",
+      "model": "CL21C222JBFNNNE",
+      "footprint": "C0805",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "94700aff0a364e369ef5ea78e582bcf1",
+      "value": "2.2nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL21C222JBFNNNE.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            18,
+            8
+          ]
+        }
+      ]
+    },
+    "C2890616": {
+      "code": "C2890616",
+      "model": "N096-1608TBBIG11-H13",
+      "footprint": "OLED-SMD_ST7735S",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "1a67523763b042979a28407a6f93d651",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "N096-1608TBBIG11-H13.1",
+          "bbox": {
+            "minX": -25.5,
+            "minY": -70.5,
+            "maxX": 25.5,
+            "maxY": 70.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "NC",
+              "x": -35,
+              "y": 60,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "NC",
+              "x": -35,
+              "y": 50,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "SDA",
+              "x": -35,
+              "y": 40,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "SCL",
+              "x": -35,
+              "y": 30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "RS",
+              "x": -35,
+              "y": 20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "RESET",
+              "x": -35,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "CS",
+              "x": -35,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "GND",
+              "x": -35,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "9",
+              "pinName": "NC",
+              "x": -35,
+              "y": -20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "10",
+              "pinName": "VDD",
+              "x": -35,
+              "y": -30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "11",
+              "pinName": "LEDK",
+              "x": -35,
+              "y": -40,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "12",
+              "pinName": "LEDA",
+              "x": -35,
+              "y": -50,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "13",
+              "pinName": "GND",
+              "x": -35,
+              "y": -60,
+              "rotation": 180
+            }
+          ],
+          "nameSize": [
+            79,
+            8
+          ]
+        }
+      ]
+    },
+    "C2913201": {
+      "code": "C2913201",
+      "model": "ESP32-S3-WROOM-1-N8R8",
+      "footprint": "WIRELM-SMD_ESP32-S3-WROOM-1",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "f1c4b28a063f4c649ca8e2a2600c5103",
+      "value": "2.4GHz",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "ESP32-S3-WROOM-1(N8R8).1",
+          "bbox": {
+            "minX": -70.5,
+            "minY": -90.5,
+            "maxX": 70.5,
+            "maxY": 90.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "GND",
+              "x": -80,
+              "y": 80,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "3V3",
+              "x": -80,
+              "y": 70,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "EN",
+              "x": -80,
+              "y": 60,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "IO4",
+              "x": -80,
+              "y": 50,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "IO5",
+              "x": -80,
+              "y": 40,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "IO6",
+              "x": -80,
+              "y": 30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "IO7",
+              "x": -80,
+              "y": 20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "IO15",
+              "x": -80,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "9",
+              "pinName": "IO16",
+              "x": -80,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "10",
+              "pinName": "IO17",
+              "x": -80,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "11",
+              "pinName": "IO18",
+              "x": -80,
+              "y": -20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "12",
+              "pinName": "IO8",
+              "x": -80,
+              "y": -30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "13",
+              "pinName": "IO19",
+              "x": -80,
+              "y": -40,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "14",
+              "pinName": "IO20",
+              "x": -80,
+              "y": -50,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "15",
+              "pinName": "IO3",
+              "x": -55,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "16",
+              "pinName": "IO46",
+              "x": -45,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "17",
+              "pinName": "IO9",
+              "x": -35,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "18",
+              "pinName": "IO10",
+              "x": -25,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "19",
+              "pinName": "IO11",
+              "x": -15,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "20",
+              "pinName": "IO12",
+              "x": -5,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "21",
+              "pinName": "IO13",
+              "x": 5,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "22",
+              "pinName": "IO14",
+              "x": 15,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "23",
+              "pinName": "IO21",
+              "x": 25,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "24",
+              "pinName": "IO47",
+              "x": 35,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "25",
+              "pinName": "IO48",
+              "x": 45,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "26",
+              "pinName": "IO45",
+              "x": 55,
+              "y": -100,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "27",
+              "pinName": "IO0",
+              "x": 80,
+              "y": -50,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "28",
+              "pinName": "IO35",
+              "x": 80,
+              "y": -40,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "29",
+              "pinName": "IO36",
+              "x": 80,
+              "y": -30,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "30",
+              "pinName": "IO37",
+              "x": 80,
+              "y": -20,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "31",
+              "pinName": "IO38",
+              "x": 80,
+              "y": -10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "32",
+              "pinName": "IO39",
+              "x": 80,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "33",
+              "pinName": "IO40",
+              "x": 80,
+              "y": 10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "34",
+              "pinName": "IO41",
+              "x": 80,
+              "y": 20,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "35",
+              "pinName": "IO42",
+              "x": 80,
+              "y": 30,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "36",
+              "pinName": "RXD0",
+              "x": 80,
+              "y": 40,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "37",
+              "pinName": "TXD0",
+              "x": 80,
+              "y": 50,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "38",
+              "pinName": "IO2",
+              "x": 80,
+              "y": 60,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "39",
+              "pinName": "IO1",
+              "x": 80,
+              "y": 70,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "40",
+              "pinName": "GND",
+              "x": 80,
+              "y": 80,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "41",
+              "pinName": "GND",
+              "x": 0,
+              "y": 100,
+              "rotation": 90
+            }
+          ],
+          "nameSize": [
+            24,
+            8
+          ]
+        }
+      ]
+    },
+    "C2960862": {
+      "code": "C2960862",
+      "model": "FRC0603F2212TS",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "b5144eb014ce41d7a72a460b56c18b84",
+      "value": "22.1kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "FRC0603F2212TS.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -5.5,
+            "maxX": 10.5,
+            "maxY": 5.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            23,
+            8
+          ]
+        }
+      ]
+    },
+    "C296107": {
+      "code": "C296107",
+      "model": "0805N822J500CT",
+      "footprint": "C0805",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "39f18942304b44fbb626137e7f55a51c",
+      "value": "8.2nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "0805N822J500CT.1",
+          "bbox": {
+            "minX": -8.5,
+            "minY": -10.5,
+            "maxX": 8.5,
+            "maxY": 10.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": 0,
+              "y": -20,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 0,
+              "y": 20,
+              "rotation": 90
+            }
+          ],
+          "nameSize": [
+            18,
+            8
+          ]
+        }
+      ]
+    },
+    "C307331": {
+      "code": "C307331",
+      "model": "CL05B104KB54PNC",
+      "footprint": "C0402",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "33dbcd8e8b3241828899bb3c808db9eb",
+      "value": "100nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL05B104KB54PNC.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            20,
+            8
+          ]
+        }
+      ]
+    },
+    "C30926": {
+      "code": "C30926",
+      "model": "0603B104K500NT",
+      "footprint": "C0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "30088973f52840d2bd6bf53f8709bf10",
+      "value": "100nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "0603B104K500NT.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            20,
+            8
+          ]
+        }
+      ]
+    },
+    "C31850": {
+      "code": "C31850",
+      "model": "0603WAF2202T5E",
+      "footprint": "R0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "dae1a5d4e3554561babbb6745e7d62d9",
+      "value": "22kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF2202T5E.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -4.5,
+            "maxX": 10.5,
+            "maxY": 4.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C342796": {
+      "code": "C342796",
+      "model": "CGA3EAC0G2A103JT000E",
+      "footprint": "C0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "4f087aa361944b2886b1947d895c03a9",
+      "value": "10nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CGA3EAC0G2A103JT000E.1",
+          "bbox": {
+            "minX": -8.5,
+            "minY": -10.5,
+            "maxX": 8.5,
+            "maxY": 10.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": 0,
+              "y": -20,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 0,
+              "y": 20,
+              "rotation": 90
+            }
+          ],
+          "nameSize": [
+            16,
+            8
+          ]
+        }
+      ]
+    },
+    "C37361": {
+      "code": "C37361",
+      "model": "SN74LVC2G14DCKR",
+      "footprint": "SC-70-6_L2.2-W1.3-P0.65-LS2.2-BR",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "48a766a3b44742ef84b793a75a17257d",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "SN74LVC2G14DCKR.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -37.5,
+            "maxX": 23.5,
+            "maxY": 35.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1A",
+              "x": -20,
+              "y": 25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "GND",
+              "x": -20,
+              "y": 15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "2A",
+              "x": -20,
+              "y": 5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "2Y",
+              "x": -20,
+              "y": -5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "VCC",
+              "x": -20,
+              "y": -15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "1Y",
+              "x": -20,
+              "y": -25,
+              "rotation": 180
+            }
+          ],
+          "nameSize": [
+            68,
+            8
+          ]
+        }
+      ]
+    },
+    "C405303": {
+      "code": "C405303",
+      "model": "GRM31C5C2A104JA01L",
+      "footprint": "C1206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "f4551e78d1cd4a28a6c8f6840102235e",
+      "value": "100nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "GRM31C5C2A104JA01L.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            20,
+            8
+          ]
+        }
+      ]
+    },
+    "C41430892": {
+      "code": "C41430892",
+      "model": "SIQ-02FVS3",
+      "footprint": "SW-SMD_SIQ-02FVS3",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "1e40a31b19844467964f34ffd33fda19",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "pid8a0e77bacb214e",
+          "bbox": {
+            "minX": -30.5,
+            "minY": -10.5,
+            "maxX": 30.5,
+            "maxY": 30.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "EH",
+              "x": 50,
+              "y": 10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "EH",
+              "x": -50,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A",
+              "pinName": "A",
+              "x": -20,
+              "y": -30,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "B",
+              "pinName": "B",
+              "x": 20,
+              "y": -30,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "C",
+              "pinName": "C",
+              "x": 10,
+              "y": -30,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "S",
+              "pinName": "S",
+              "x": -10,
+              "y": -30,
+              "rotation": 270
+            }
+          ],
+          "nameSize": [
+            34,
+            7
+          ]
+        }
+      ]
+    },
+    "C416030": {
+      "code": "C416030",
+      "model": "AR06FTCV6800",
+      "footprint": "R1206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "a1d1f78b073f4bd685ae99a283945f14",
+      "value": "680Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "AR06FTCV6800.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -5.5,
+            "maxX": 10.5,
+            "maxY": 5.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C440198": {
+      "code": "C440198",
+      "model": "GRM21BR61H106KE43L",
+      "footprint": "C0805",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "6e5726223dd84f70bc3b626fc7d1f72c",
+      "value": "10uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "GRM21BR61H106KE43L.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            16,
+            8
+          ]
+        }
+      ]
+    },
+    "C45783": {
+      "code": "C45783",
+      "model": "CL21A226MAQNNNE",
+      "footprint": "C0805",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "159c3da60be9490abf4e97599788a0d5",
+      "value": "22uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL21A226MAQNNNE.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            16,
+            8
+          ]
+        }
+      ]
+    },
+    "C468240": {
+      "code": "C468240",
+      "model": "TPA3255DDVR",
+      "footprint": "HTSSOP-44_L14.0-W6.1-P0.64-LS8.1-BL",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "4a753b08c6d84b76a968115265c27208",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "TPA3255DDVR.1",
+          "bbox": {
+            "minX": -60.5,
+            "minY": -115.5,
+            "maxX": 60.5,
+            "maxY": 115.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "GVDD_AB",
+              "x": -70,
+              "y": 105,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "VDD",
+              "x": -70,
+              "y": 95,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "M1",
+              "x": -70,
+              "y": 85,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "M2",
+              "x": -70,
+              "y": 75,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "INPUT_A",
+              "x": -70,
+              "y": 65,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "INPUT_B",
+              "x": -70,
+              "y": 55,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "OC_ADJ",
+              "x": -70,
+              "y": 45,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "FREQ_ADJ",
+              "x": -70,
+              "y": 35,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "9",
+              "pinName": "OSC_IOM",
+              "x": -70,
+              "y": 25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "10",
+              "pinName": "OSC_IOP",
+              "x": -70,
+              "y": 15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "11",
+              "pinName": "DVDD",
+              "x": -70,
+              "y": 5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "12",
+              "pinName": "GND",
+              "x": -70,
+              "y": -5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "13",
+              "pinName": "GND",
+              "x": -70,
+              "y": -15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "14",
+              "pinName": "AVDD",
+              "x": -70,
+              "y": -25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "15",
+              "pinName": "C_START",
+              "x": -70,
+              "y": -35,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "16",
+              "pinName": "INPUT_C",
+              "x": -70,
+              "y": -45,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "17",
+              "pinName": "INPUT_D",
+              "x": -70,
+              "y": -55,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "18",
+              "pinName": "RESET#",
+              "x": -70,
+              "y": -65,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "19",
+              "pinName": "FAULT#",
+              "x": -70,
+              "y": -75,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "20",
+              "pinName": "VBG",
+              "x": -70,
+              "y": -85,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "21",
+              "pinName": "CLIP_OTW#",
+              "x": -70,
+              "y": -95,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "22",
+              "pinName": "GVDD_CD",
+              "x": -70,
+              "y": -105,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "23",
+              "pinName": "BST_D",
+              "x": 70,
+              "y": -105,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "24",
+              "pinName": "BST_C",
+              "x": 70,
+              "y": -95,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "25",
+              "pinName": "GND",
+              "x": 70,
+              "y": -85,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "26",
+              "pinName": "GND",
+              "x": 70,
+              "y": -75,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "27",
+              "pinName": "OUT_D",
+              "x": 70,
+              "y": -65,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "28",
+              "pinName": "OUT_D",
+              "x": 70,
+              "y": -55,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "29",
+              "pinName": "PVDD_CD",
+              "x": 70,
+              "y": -45,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "30",
+              "pinName": "PVDD_CD",
+              "x": 70,
+              "y": -35,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "31",
+              "pinName": "PVDD_CD",
+              "x": 70,
+              "y": -25,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "32",
+              "pinName": "OUT_C",
+              "x": 70,
+              "y": -15,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "33",
+              "pinName": "GND",
+              "x": 70,
+              "y": -5,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "34",
+              "pinName": "GND",
+              "x": 70,
+              "y": 5,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "35",
+              "pinName": "OUT_B",
+              "x": 70,
+              "y": 15,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "36",
+              "pinName": "PVDD_AB",
+              "x": 70,
+              "y": 25,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "37",
+              "pinName": "PVDD_AB",
+              "x": 70,
+              "y": 35,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "38",
+              "pinName": "PVDD_AB",
+              "x": 70,
+              "y": 45,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "39",
+              "pinName": "OUT_A",
+              "x": 70,
+              "y": 55,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "40",
+              "pinName": "OUT_A",
+              "x": 70,
+              "y": 65,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "41",
+              "pinName": "GND",
+              "x": 70,
+              "y": 75,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "42",
+              "pinName": "GND",
+              "x": 70,
+              "y": 85,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "43",
+              "pinName": "BST_B",
+              "x": 70,
+              "y": 95,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "44",
+              "pinName": "BST_A",
+              "x": 70,
+              "y": 105,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            49,
+            8
+          ]
+        }
+      ]
+    },
+    "C487440": {
+      "code": "C487440",
+      "model": "VKME1452A101MV",
+      "footprint": "CAP-SMD_BD10.0-L10.3-W10.3-FD_L14.5",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "c08160367aa5437f842c62a16682034b",
+      "value": "100uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "VKME1452A101MV.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -10.5,
+            "maxX": 3.593645,
+            "maxY": 10.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            20,
+            8
+          ]
+        }
+      ]
+    },
+    "C49191471": {
+      "code": "C49191471",
+      "model": "STCC4-D-R3",
+      "footprint": "LAG-8_L4.0-W3.0-P1.15-TL",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "3f9674fab310430ca1a828fa3539ab97",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "STCC4-D-R3.1",
+          "bbox": {
+            "minX": -40.5,
+            "minY": -20.5,
+            "maxX": 40.5,
+            "maxY": 30.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "SCL",
+              "x": -50,
+              "y": 20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "SDA_C",
+              "x": -50,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "ADDR",
+              "x": -50,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "VSS",
+              "x": -50,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "SDA",
+              "x": 50,
+              "y": -10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "VDDIO",
+              "x": 50,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "VDD",
+              "x": 50,
+              "y": 10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "SCL_C",
+              "x": 50,
+              "y": 20,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            42,
+            8
+          ]
+        }
+      ]
+    },
+    "C49678": {
+      "code": "C49678",
+      "model": "CC0805KRX7R9BB104",
+      "footprint": "C0805",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "e0a15c1cd8cb4f37aa658da9c5c7bfb4",
+      "value": "100nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CC0805KRX7R9BB104.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            20,
+            8
+          ]
+        }
+      ]
+    },
+    "C503214": {
+      "code": "C503214",
+      "model": "01EC1882SHG47uF16V",
+      "footprint": "CAP-TH_BD5.0-P2.00-D0.8-FD",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "c4cd8c9d27b44cb0a32ac8c045dba033",
+      "value": "47uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "01EC1882SHG47UF16V.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -10.5,
+            "maxX": 3.593645,
+            "maxY": 10.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            16,
+            8
+          ]
+        }
+      ]
+    },
+    "C509976": {
+      "code": "C509976",
+      "model": "RFU02VSM6STR",
+      "footprint": "TUMD2SM_L2.0-W1.4-LS2.50-FD",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "76e2e23fa5294ad092a40a4a8989b295",
+      "value": "",
+      "kind": "D",
+      "units": [
+        {
+          "unit": "RFU02VSM6STR.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -7.5,
+            "maxX": 10.5,
+            "maxY": 7.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "K",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "A",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            56,
+            8
+          ]
+        }
+      ]
+    },
+    "C5121645": {
+      "code": "C5121645",
+      "model": "INN650D260A",
+      "footprint": "DFN-8_L8.0-W8.0-P2.00-BL-EP",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "81d576aa267d467a86b5c8ee2cbbae30",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "INN650D260A.1",
+          "bbox": {
+            "minX": -20.5,
+            "minY": -30.5,
+            "maxX": 20.5,
+            "maxY": 30.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "D",
+              "x": -30,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "D",
+              "x": -30,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "D",
+              "x": -30,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "D",
+              "x": -30,
+              "y": -20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "S",
+              "x": 30,
+              "y": -20,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "S",
+              "x": 30,
+              "y": -10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "SK",
+              "x": 30,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "G",
+              "x": 30,
+              "y": 10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "9",
+              "pinName": "EP",
+              "x": 30,
+              "y": 20,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            46,
+            8
+          ]
+        }
+      ]
+    },
+    "C52128": {
+      "code": "C52128",
+      "model": "1812B105K101NT",
+      "footprint": "C1812",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "82e57fab90874c45922769eef7f8d338",
+      "value": "1uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "1812B105K101NT.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            13,
+            8
+          ]
+        }
+      ]
+    },
+    "C52923": {
+      "code": "C52923",
+      "model": "CL05A105KA5NQNC",
+      "footprint": "C0402",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "992c7b7e1330424dbc2a0bbf52aedab3",
+      "value": "1uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL05A105KA5NQNC.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            13,
+            8
+          ]
+        }
+      ]
+    },
+    "C55077": {
+      "code": "C55077",
+      "model": "1206B103K101NT",
+      "footprint": "C1206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "9151af825ecf41f694670537c5049f24",
+      "value": "10nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "1206B103K101NT.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            16,
+            8
+          ]
+        }
+      ]
+    },
+    "C692639": {
+      "code": "C692639",
+      "model": "GRM2165C1H272GA01D",
+      "footprint": "C0805",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "f5fd9ff45fad4b8c9eedb37ff8053588",
+      "value": "2.7nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "GRM2165C1H272GA01D.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 10.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            18,
+            8
+          ]
+        }
+      ]
+    },
+    "C713147": {
+      "code": "C713147",
+      "model": "ECA1CM100",
+      "footprint": "CAP-TH_BD5.0-P2.00-D0.6-FD",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "ebaac0664bec4961b13ca54bdbc8d7ac",
+      "value": "10uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "ECA1CM100.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -7.5,
+            "maxX": 10.5,
+            "maxY": 7.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            16,
+            8
+          ]
+        }
+      ]
+    },
+    "C7426": {
+      "code": "C7426",
+      "model": "NE5532DR",
+      "footprint": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "d54eeed0024e411cae277a08da511556",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "NE5532DR.2",
+          "bbox": {
+            "minX": -20.5,
+            "minY": -20.5,
+            "maxX": 20.5,
+            "maxY": 20.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "OUT1",
+              "x": 40,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "IN1-",
+              "x": -40,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "IN1+",
+              "x": -40,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "VCC-/GND",
+              "x": 0,
+              "y": -30,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "VCC+",
+              "x": 0,
+              "y": 30,
+              "rotation": 90
+            }
+          ],
+          "nameSize": [
+            36,
+            8
+          ]
+        },
+        {
+          "unit": "NE5532DR.3",
+          "bbox": {
+            "minX": -20.5,
+            "minY": -20.5,
+            "maxX": 20.5,
+            "maxY": 20.5
+          },
+          "pins": [
+            {
+              "pinNumber": "5",
+              "pinName": "IN2+",
+              "x": -40,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "IN2-",
+              "x": -40,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "OUT2",
+              "x": 40,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            30,
+            7
+          ]
+        }
+      ]
+    },
+    "C7461852": {
+      "code": "C7461852",
+      "model": "SHT40-CD1B-R3",
+      "footprint": "DFN-4_L1.5-W1.5-P0.80-TL-EP",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "24c1ceeebd77485f8ed8b7a7f7635032",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "SHT40-CD1B-R3.1",
+          "bbox": {
+            "minX": -25.5,
+            "minY": -10.5,
+            "maxX": 25.5,
+            "maxY": 30.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "SDA",
+              "x": -35,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "SCL",
+              "x": -35,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "VDD",
+              "x": 35,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "VSS",
+              "x": 35,
+              "y": 10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "EP",
+              "x": 35,
+              "y": 20,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            55,
+            8
+          ]
+        }
+      ]
+    },
+    "C76606": {
+      "code": "C76606",
+      "model": "C1608C0G2E101JT000N",
+      "footprint": "C0603",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "691ff851d68e4b6496f7a7b73be6ec49",
+      "value": "100pF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "C1608C0G2E101JT000N.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            20,
+            8
+          ]
+        }
+      ]
+    },
+    "C783606": {
+      "code": "C783606",
+      "model": "PCM1794ADBR",
+      "footprint": "SSOP-28_L10.2-W5.3-P0.65-LS7.8-BL",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "019de3e3feab4554bf1a45812cdfb016",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "PCM1794ADBR.1",
+          "bbox": {
+            "minX": -40.5,
+            "minY": -75.5,
+            "maxX": 40.5,
+            "maxY": 75.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "MONO",
+              "x": -50,
+              "y": 65,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "CHSL",
+              "x": -50,
+              "y": 55,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "DEM",
+              "x": -50,
+              "y": 45,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "LRCK",
+              "x": -50,
+              "y": 35,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "DATA",
+              "x": -50,
+              "y": 25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "BCK",
+              "x": -50,
+              "y": 15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "SCK",
+              "x": -50,
+              "y": 5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "DGND",
+              "x": -50,
+              "y": -5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "9",
+              "pinName": "VDD",
+              "x": -50,
+              "y": -15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "10",
+              "pinName": "MUTE",
+              "x": -50,
+              "y": -25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "11",
+              "pinName": "FMT0",
+              "x": -50,
+              "y": -35,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "12",
+              "pinName": "FMT1",
+              "x": -50,
+              "y": -45,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "13",
+              "pinName": "ZERO",
+              "x": -50,
+              "y": -55,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "14",
+              "pinName": "RST",
+              "x": -50,
+              "y": -65,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "15",
+              "pinName": "VCC2R",
+              "x": 50,
+              "y": -65,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "16",
+              "pinName": "AGND3R",
+              "x": 50,
+              "y": -55,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "17",
+              "pinName": "IOUTR+",
+              "x": 50,
+              "y": -45,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "18",
+              "pinName": "IOUTR-",
+              "x": 50,
+              "y": -35,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "19",
+              "pinName": "AGND1",
+              "x": 50,
+              "y": -25,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "20",
+              "pinName": "IREF",
+              "x": 50,
+              "y": -15,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "21",
+              "pinName": "VCOMR",
+              "x": 50,
+              "y": -5,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "22",
+              "pinName": "VCOML",
+              "x": 50,
+              "y": 5,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "23",
+              "pinName": "VCC1",
+              "x": 50,
+              "y": 15,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "24",
+              "pinName": "AGND2",
+              "x": 50,
+              "y": 25,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "25",
+              "pinName": "IOUTL+",
+              "x": 50,
+              "y": 35,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "26",
+              "pinName": "IOUTL-",
+              "x": 50,
+              "y": 45,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "27",
+              "pinName": "AGND3L",
+              "x": 50,
+              "y": 55,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "28",
+              "pinName": "VCC2L",
+              "x": 50,
+              "y": 65,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            51,
+            8
+          ]
+        }
+      ]
+    },
+    "C78988": {
+      "code": "C78988",
+      "model": "SY8089AAAC",
+      "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "8cfd65b3cdf844cdadfefd57318dcba1",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "SY8089AAAC.1",
+          "bbox": {
+            "minX": -30.5,
+            "minY": -22.5,
+            "maxX": 30.5,
+            "maxY": 22.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "EN",
+              "x": -40,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "GND",
+              "x": -40,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "LX",
+              "x": -40,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "IN",
+              "x": 40,
+              "y": -10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "FB",
+              "x": 40,
+              "y": 10,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            44,
+            8
+          ]
+        }
+      ]
+    },
+    "C86497": {
+      "code": "C86497",
+      "model": "640445-2",
+      "footprint": "CONN-TH_2P-P3.96_640445-2",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "5c64cd1ad6bd4675b88cc8e63aedd4e9",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "640445-2.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -17.5,
+            "maxX": 18.5,
+            "maxY": 15.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": -15,
+              "y": -5,
+              "rotation": 180
+            }
+          ],
+          "nameSize": [
+            30,
+            8
+          ]
+        }
+      ]
+    },
+    "C870656": {
+      "code": "C870656",
+      "model": "RT1206BRD07330RL",
+      "footprint": "R1206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "49a1177498bd425b88995332900cf41f",
+      "value": "330Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "RT1206BRD07330RL.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -5.5,
+            "maxX": 10.5,
+            "maxY": 5.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C870832": {
+      "code": "C870832",
+      "model": "RT1206BRD07620RL",
+      "footprint": "R1206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "955070df5d10452ebfdbfc5a30ee259b",
+      "value": "620Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "RT1206BRD07620RL.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -5.5,
+            "maxX": 10.5,
+            "maxY": 5.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C870902": {
+      "code": "C870902",
+      "model": "RT1206BRD07820RL",
+      "footprint": "R1206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "09eebceff6084d1f9a9bf7922d3b1874",
+      "value": "820Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "RT1206BRD07820RL.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -5.5,
+            "maxX": 10.5,
+            "maxY": 5.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            17,
+            8
+          ]
+        }
+      ]
+    },
+    "C88733": {
+      "code": "C88733",
+      "model": "50PX470MEFC10X20",
+      "footprint": "CAP-TH_BD10.0-P5.00-D1.0-FD",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "c66b32c972ca4b15ac42e7234161ab96",
+      "value": "470uF",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "50PX470MEFC10X20.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            20,
+            8
+          ]
+        }
+      ]
+    },
+    "C894995": {
+      "code": "C894995",
+      "model": "NCP51820AMNTWG",
+      "footprint": "QFN-15_L4.0-W4.4-P0.50-TL",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "2eb5840189be4d8f9277edc50226ad29",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "NCP51820AMNTWG.1",
+          "bbox": {
+            "minX": -35.5,
+            "minY": -45.5,
+            "maxX": 35.5,
+            "maxY": 45.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "VDDH",
+              "x": -45,
+              "y": 35,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "HOSRC",
+              "x": -45,
+              "y": 25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "HOSNK",
+              "x": -45,
+              "y": 15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "SW",
+              "x": -45,
+              "y": 5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "VDDL",
+              "x": -45,
+              "y": -5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "LOSRC",
+              "x": -45,
+              "y": -15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "LOSNK",
+              "x": -45,
+              "y": -25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "PGND",
+              "x": -45,
+              "y": -35,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "9",
+              "pinName": "DT",
+              "x": 45,
+              "y": -30,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "10",
+              "pinName": "SGND",
+              "x": 45,
+              "y": -20,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "11",
+              "pinName": "LIN",
+              "x": 45,
+              "y": -10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "12",
+              "pinName": "HIN",
+              "x": 45,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "13",
+              "pinName": "EN",
+              "x": 45,
+              "y": 10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "14",
+              "pinName": "VDD",
+              "x": 45,
+              "y": 20,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "15",
+              "pinName": "VBST",
+              "x": 45,
+              "y": 30,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            67,
+            8
+          ]
+        }
+      ]
+    },
+    "C9196": {
+      "code": "C9196",
+      "model": "1206B102K202NT",
+      "footprint": "C1206",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "c600502f256149b98caa24d4827d4a7a",
+      "value": "1nF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "1206B102K202NT.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            13,
+            8
+          ]
+        }
+      ]
+    },
+    "C94590": {
+      "code": "C94590",
+      "model": "OPA1612AIDR",
+      "footprint": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "5fc030edb0ba45faa58d5bdf620950c0",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "OPA1612AIDR.1",
+          "bbox": {
+            "minX": -40.5,
+            "minY": -30.5,
+            "maxX": 30.5,
+            "maxY": 20.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "OUTA",
+              "x": -50,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "-INA",
+              "x": -50,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "+INA",
+              "x": -50,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "V-",
+              "x": -50,
+              "y": -20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "+INB",
+              "x": 40,
+              "y": -20,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "-INB",
+              "x": 40,
+              "y": -10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "OUTB",
+              "x": 40,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "V+",
+              "x": 40,
+              "y": 10,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            47,
+            8
+          ]
+        }
+      ]
+    },
+    "C95096": {
+      "code": "C95096",
+      "model": "35YXJ2200M16X25",
+      "footprint": "CAP-TH_BD16.0-P7.50-D1.2-FD",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "811d51f93f704a1f9a47c74b7e1a192e",
+      "value": "2200uF",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "35YXJ2200M16X25.1",
+          "bbox": {
+            "minX": -10.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            21,
+            7
+          ]
+        }
+      ]
+    },
+    "C9900020692": {
+      "code": "C9900020692",
+      "model": "RV097NS音量可调电位器双联8脚音响功放音箱调节",
+      "footprint": "RES-ADJ-TH_RV097NS_C9900020692",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "3c7b5cbddf8b4a4d88ad65ceedd7d8d8",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "RV097NS音量可调电位器双联8脚音响功放音箱调节.1",
+          "bbox": {
+            "minX": -30.5,
+            "minY": -50.5,
+            "maxX": 30.5,
+            "maxY": 50.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "A1",
+              "x": -20,
+              "y": -30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "W1",
+              "x": 0,
+              "y": -10,
+              "rotation": 90
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "B1",
+              "x": 20,
+              "y": -30,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "A2",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "W2",
+              "x": 0,
+              "y": 20,
+              "rotation": 90
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "B2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "S1",
+              "x": -20,
+              "y": 30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "S2",
+              "x": 20,
+              "y": 30,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            161,
+            8
+          ],
+          "enclosure": {
+            "outline": [
+              -30.0,
+              -50.0,
+              30.0,
+              50.0
+            ],
+            "figures": [
+              [
+                [
+                  -10.0,
+                  -25.0
+                ],
+                [
+                  10.0,
+                  -25.0
+                ],
+                [
+                  10.0,
+                  -35.0
+                ],
+                [
+                  -10.0,
+                  -35.0
+                ],
+                [
+                  -10.0,
+                  -25.0
+                ]
+              ],
+              [
+                [
+                  0.0,
+                  -25.0
+                ],
+                [
+                  -2.0,
+                  -20.0
+                ],
+                [
+                  2.0,
+                  -20.0
+                ],
+                [
+                  0.0,
+                  -25.0
+                ]
+              ],
+              [
+                [
+                  -10.0,
+                  5.0
+                ],
+                [
+                  10.0,
+                  5.0
+                ],
+                [
+                  10.0,
+                  -5.0
+                ],
+                [
+                  -10.0,
+                  -5.0
+                ],
+                [
+                  -10.0,
+                  5.0
+                ]
+              ],
+              [
+                [
+                  0.0,
+                  5.0
+                ],
+                [
+                  -2.0,
+                  10.0
+                ],
+                [
+                  2.0,
+                  10.0
+                ],
+                [
+                  0.0,
+                  5.0
+                ]
+              ],
+              [
+                [
+                  -10.0,
+                  30.0
+                ],
+                [
+                  0.0,
+                  40.0
+                ]
+              ]
+            ],
+            "bars": {
+              "2": [
+                [
+                  0.0,
+                  -10.0
+                ],
+                [
+                  0.0,
+                  -20.0
+                ]
+              ],
+              "1": [
+                [
+                  -20.0,
+                  -30.0
+                ],
+                [
+                  -10.0,
+                  -30.0
+                ]
+              ],
+              "3": [
+                [
+                  20.0,
+                  -30.0
+                ],
+                [
+                  10.0,
+                  -30.0
+                ]
+              ],
+              "5": [
+                [
+                  0.0,
+                  20.0
+                ],
+                [
+                  0.0,
+                  10.0
+                ]
+              ],
+              "4": [
+                [
+                  -20.0,
+                  0.0
+                ],
+                [
+                  -10.0,
+                  0.0
+                ]
+              ],
+              "6": [
+                [
+                  20.0,
+                  0.0
+                ],
+                [
+                  10.0,
+                  0.0
+                ]
+              ],
+              "8": [
+                [
+                  20.0,
+                  30.0
+                ],
+                [
+                  10.0,
+                  30.0
+                ]
+              ],
+              "7": [
+                [
+                  -20.0,
+                  30.0
+                ],
+                [
+                  -10.0,
+                  30.0
+                ]
+              ]
+            },
+            "device": "3c7b5cbddf8b4a4d88ad65ceedd7d8d8",
+            "symbol": "d640f6081fa64ca4",
+            "checksum": "b5b26224dc35eca6f1efb138a317d191e209697d741397db6fae0d9fbd41e425"
+          }
+        }
+      ]
+    },
+    "C9900020693": {
+      "code": "C9900020693",
+      "model": "RV097NSB50K音量可调电位器503双联6脚音响功放音箱调节",
+      "footprint": "RES-ADJ-TH_RV097NSB50K",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "deviceUuid": "15bbcb7917fe4e9e94f440819093c1e9",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "RV097NSB50K音量可调电位器503双联6脚音响功放音箱调节.1",
+          "bbox": {
+            "minX": -40.5,
+            "minY": -30.5,
+            "maxX": 30.5,
+            "maxY": 30.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "A1",
+              "x": -30,
+              "y": 20,
+              "rotation": 90
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "W1",
+              "x": -10,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "B1",
+              "x": -30,
+              "y": -20,
+              "rotation": 270
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "A2",
+              "x": 0,
+              "y": 20,
+              "rotation": 90
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "W2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "B2",
+              "x": 0,
+              "y": -20,
+              "rotation": 270
+            }
+          ],
+          "nameSize": [
+            190,
+            8
+          ],
+          "enclosure": {
+            "outline": [
+              -40.0,
+              -30.0,
+              30.0,
+              30.0
+            ],
+            "figures": [
+              [
+                [
+                  5.0,
+                  10.0
+                ],
+                [
+                  5.0,
+                  -10.0
+                ],
+                [
+                  -5.0,
+                  -10.0
+                ],
+                [
+                  -5.0,
+                  10.0
+                ],
+                [
+                  5.0,
+                  10.0
+                ]
+              ],
+              [
+                [
+                  5.0,
+                  0.0
+                ],
+                [
+                  10.0,
+                  2.0
+                ],
+                [
+                  10.0,
+                  -2.0
+                ],
+                [
+                  5.0,
+                  0.0
+                ]
+              ],
+              [
+                [
+                  -25.0,
+                  10.0
+                ],
+                [
+                  -25.0,
+                  -10.0
+                ],
+                [
+                  -35.0,
+                  -10.0
+                ],
+                [
+                  -35.0,
+                  10.0
+                ],
+                [
+                  -25.0,
+                  10.0
+                ]
+              ],
+              [
+                [
+                  -25.0,
+                  0.0
+                ],
+                [
+                  -20.0,
+                  2.0
+                ],
+                [
+                  -20.0,
+                  -2.0
+                ],
+                [
+                  -25.0,
+                  0.0
+                ]
+              ]
+            ],
+            "bars": {
+              "5": [
+                [
+                  20.0,
+                  0.0
+                ],
+                [
+                  10.0,
+                  0.0
+                ]
+              ],
+              "4": [
+                [
+                  0.0,
+                  20.0
+                ],
+                [
+                  0.0,
+                  10.0
+                ]
+              ],
+              "6": [
+                [
+                  0.0,
+                  -20.0
+                ],
+                [
+                  0.0,
+                  -10.0
+                ]
+              ],
+              "2": [
+                [
+                  -10.0,
+                  0.0
+                ],
+                [
+                  -20.0,
+                  0.0
+                ]
+              ],
+              "1": [
+                [
+                  -30.0,
+                  20.0
+                ],
+                [
+                  -30.0,
+                  10.0
+                ]
+              ],
+              "3": [
+                [
+                  -30.0,
+                  -20.0
+                ],
+                [
+                  -30.0,
+                  -10.0
+                ]
+              ]
+            },
+            "device": "15bbcb7917fe4e9e94f440819093c1e9",
+            "symbol": "ece8b2054a08ff6c",
+            "checksum": "9f8fb3a3d53cb19a64102cc18a178af3543eebb5fbae4afd4632d3db9820abe2"
+          }
+        }
+      ]
+    }
+  }
+}

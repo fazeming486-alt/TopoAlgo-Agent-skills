@@ -1,0 +1,1652 @@
+{
+  "format": "schematic.parts/1",
+  "sha256": "ebc41866d7cea2ecd2fa41d3731140bd8caf83f1b51cadf73c93355361c7a2ee",
+  "parts": {
+    "C124376": {
+      "code": "C124376",
+      "model": "B-2100S03P-A110",
+      "supplier": "C124376",
+      "footprint": "HDR-TH_3P-P2.54-V-M-1",
+      "deviceUuid": "8c5282bb0a03497ca34b12735e6b8dae",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "210S-1*3P L=11.6MMGold-plated black.1",
+          "bbox": {
+            "minX": -10,
+            "minY": -20,
+            "maxX": 20,
+            "maxY": 20
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "3",
+              "x": -20,
+              "y": -10,
+              "rotation": 180
+            }
+          ],
+          "nameSize": [
+            90,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525308088",
+        "editVersion": "4.1.128",
+        "sourceSha256": "770d29652d4118531b584e916ac0117256910631439902f7e9a1779cae716803",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "5ea91463496b4920a481d1eaee83c158",
+        "footprintUuid": "28ec716cb96a485887b9d342b47ecf21"
+      }
+    },
+    "C131054": {
+      "code": "C131054",
+      "model": "RC0603FR-07499KL",
+      "supplier": "C131054",
+      "footprint": "R0603",
+      "deviceUuid": "820e709627734b02b3e04b5a68105074",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "499kΩ",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "RC0603FR-07499KL.1",
+          "bbox": {
+            "minX": -10,
+            "minY": -4,
+            "maxX": 10,
+            "maxY": 4
+          },
+          "pins": [
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            }
+          ],
+          "nameSize": [
+            30,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525316137",
+        "editVersion": "4.1.128",
+        "sourceSha256": "021abd03d9887336e410b8fa08a11f294064be8fb7dec7d01f6f9e9d5c1699da",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "b10434df65e94b32a8d9d9158b9207d0",
+        "footprintUuid": "50b4943912284dab97752312e589e9e2"
+      }
+    },
+    "C141836": {
+      "code": "C141836",
+      "model": "TLV62569DBVR",
+      "supplier": "C141836",
+      "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "deviceUuid": "295029f61d5744439e6ec6ba423ffc9a",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "TLV62569DBVR.1",
+          "bbox": {
+            "minX": -30,
+            "minY": -20,
+            "maxX": 30,
+            "maxY": 20
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "EN",
+              "x": -40,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "GND",
+              "x": -40,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "SW",
+              "x": -40,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "VIN",
+              "x": 40,
+              "y": -10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "FB",
+              "x": 40,
+              "y": 10,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            72,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525300107",
+        "editVersion": "4.1.128",
+        "sourceSha256": "0c757c626bc3e7c9af2b8f2d2ac578b641512e474fe43000d889b16f34a2650f",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "842f9921deda45b2b7396c79dbd126fa",
+        "footprintUuid": "124f07aad233471aaaadd3ad027839dc"
+      }
+    },
+    "C1642": {
+      "code": "C1642",
+      "model": "0603CG120J500NT",
+      "supplier": "C1642",
+      "footprint": "C0603",
+      "deviceUuid": "ee46502f3ac742068a1f6ced5d1beb7f",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "12pF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "0603CG120J500NT.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            25,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525324038",
+        "editVersion": "4.1.128",
+        "sourceSha256": "6d8b7d6e8a2edcdc4d8233c7485397a695f2ed19f5507d991aff07598d7f2a39",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "feca5376c6c842048a389083d9729ffe",
+        "footprintUuid": "76d6c29a47804db487f8a92b2621751b"
+      }
+    },
+    "C1746": {
+      "code": "C1746",
+      "model": "CL21A475KOFNNNE",
+      "supplier": "C1746",
+      "footprint": "C0805",
+      "deviceUuid": "a59cb88763ff473fb08caadf69a053c5",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "4.7uF",
+      "kind": "C",
+      "units": [
+        {
+          "unit": "CL21A475KOFNNNE.1",
+          "bbox": {
+            "minX": -5.5,
+            "minY": -8.5,
+            "maxX": 5.5,
+            "maxY": 8.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -15,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 15,
+              "y": 0,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            30,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525321518",
+        "editVersion": "4.1.128",
+        "sourceSha256": "03890b9fdb5dde216c169d675a4f73ce24b2a60a9f3cea9fdecd213fdb60c7a4",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "20f2be83e5864ccf9dec82873d1f4e1f",
+        "footprintUuid": "ccb32feceadc4298b406326a506ce8e7"
+      }
+    },
+    "C1985328": {
+      "code": "C1985328",
+      "model": "ABM10W-40.0000MHZ-8-B1U-T3",
+      "supplier": "C1985328",
+      "footprint": "CRYSTAL-SMD_4P-L2.5-W2.0-BL",
+      "deviceUuid": "672a746663d34179b2f173f999baacea",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "40MHz",
+      "kind": "Y",
+      "units": [
+        {
+          "unit": "ABM10W-40.0000MHZ-8-B1U-T3.1",
+          "bbox": {
+            "minX": -20.5,
+            "minY": -20,
+            "maxX": 20.5,
+            "maxY": 20
+          },
+          "pins": [
+            {
+              "pinNumber": "3",
+              "pinName": "OSC2",
+              "x": 30,
+              "y": 10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "1",
+              "pinName": "OSC1",
+              "x": -30,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "GND",
+              "x": 30,
+              "y": -10,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "GND",
+              "x": -30,
+              "y": 10,
+              "rotation": 180
+            }
+          ],
+          "nameSize": [
+            30,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525310433",
+        "editVersion": "4.1.128",
+        "sourceSha256": "dc771af4f7cff23118801a3b58219f4943d0b373bf1a19a20254d50efaaa33bf",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "8d1c25c2ff7949919f76e83cc05e0036",
+        "footprintUuid": "695c620dd9ab4e25ae37bdd57ca1c825"
+      }
+    },
+    "C21189": {
+      "code": "C21189",
+      "model": "0603WAF0000T5E",
+      "supplier": "C21189",
+      "footprint": "R0603",
+      "deviceUuid": "fc38f436091b49a696be03a7955956ed",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "0Ω",
+      "kind": "R",
+      "units": [
+        {
+          "unit": "0603WAF0000T5E.1",
+          "bbox": {
+            "minX": -10,
+            "minY": -4,
+            "maxX": 10,
+            "maxY": 4
+          },
+          "pins": [
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 20,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -20,
+              "y": 0,
+              "rotation": 180
+            }
+          ],
+          "nameSize": [
+            25,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525318713",
+        "editVersion": "4.1.128",
+        "sourceSha256": "a9230962e615e277afa3cdde2efa7a03e44ab1617be5078f5251510864dfa0c0",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "43176f66ee384f75aaae3d2a44b56c54",
+        "footprintUuid": "50b4943912284dab97752312e589e9e2"
+      }
+    },
+    "C221880": {
+      "code": "C221880",
+      "model": "PTS645SM43SMTR92LFS",
+      "supplier": "C221880",
+      "footprint": "KEY-SMD_4P-L6.0-W6.0-P4.50-LS9.0",
+      "deviceUuid": "1abd243981244738962830fb4482aeae",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "PTS645SM43SMTR92LFS.1",
+          "bbox": {
+            "minX": -20.5,
+            "minY": -15.5,
+            "maxX": 20.5,
+            "maxY": 25.5
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -30,
+              "y": 15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": 30,
+              "y": 15,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "3",
+              "x": -30,
+              "y": -25,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "4",
+              "x": 30,
+              "y": -25,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            114,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525313297",
+        "editVersion": "4.1.128",
+        "sourceSha256": "2aef4d534758f469dc238dd362cef8eefc5ae87c5d9209f1ba59c3fe30125a13",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "e1e251ab9b814bb99722cedc060ed1e7",
+        "footprintUuid": "315c0e4782854300b4f590d403d127bf"
+      }
+    },
+    "C5184243": {
+      "code": "C5184243",
+      "model": "USB4105-GF-A-120",
+      "supplier": "C5184243",
+      "footprint": "USB-C-SMD_MC-311D",
+      "deviceUuid": "c715e9a17f3e4becbbed5b1f88059720",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "USB4105-GF-A-120.1",
+          "bbox": {
+            "minX": -30,
+            "minY": -70,
+            "maxX": 30,
+            "maxY": 60
+          },
+          "pins": [
+            {
+              "pinNumber": "B5",
+              "pinName": "CC2",
+              "x": -40,
+              "y": -30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B6",
+              "pinName": "Dp2",
+              "x": -40,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B7",
+              "pinName": "Dn2",
+              "x": -40,
+              "y": 20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B8",
+              "pinName": "SBU2",
+              "x": -40,
+              "y": 40,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B1-A12",
+              "pinName": "GND",
+              "x": -40,
+              "y": -50,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "B4-A9",
+              "pinName": "VBUS",
+              "x": -40,
+              "y": -40,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "EH",
+              "x": 40,
+              "y": -40,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "1",
+              "pinName": "EH",
+              "x": 40,
+              "y": -50,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "A1-B12",
+              "pinName": "GND",
+              "x": -40,
+              "y": 60,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A4-B9",
+              "pinName": "VBUS",
+              "x": -40,
+              "y": 50,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A5",
+              "pinName": "CC1",
+              "x": -40,
+              "y": 30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A6",
+              "pinName": "Dp1",
+              "x": -40,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A7",
+              "pinName": "Dn1",
+              "x": -40,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "A8",
+              "pinName": "SBU1",
+              "x": -40,
+              "y": -20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "EH",
+              "x": 40,
+              "y": 50,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "EH",
+              "x": 40,
+              "y": 60,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            96,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525452635",
+        "editVersion": "4.1.128",
+        "sourceSha256": "5ca740aa48358f3e4df96ff709e337c01a112ba04d54e7cf30e2ab954fa375b9",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "e2757e7c126b4993b2ce09e28f43fa3f",
+        "footprintUuid": "a6fb42b58a6249778417c2c5e706694f"
+      }
+    },
+    "C54540373": {
+      "code": "C54540373",
+      "model": "ESP32-P4NRW32X",
+      "supplier": "C54540373",
+      "footprint": "QFN-104_L10.0-W10.0-P0.35-TL-EP7.5",
+      "deviceUuid": "c822b5581c434f46ae967fbb536bdebe",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "ESP32-P4NRW32X.1",
+          "bbox": {
+            "minX": -90,
+            "minY": -270,
+            "maxX": 90,
+            "maxY": 270
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "GPIO1",
+              "x": -100,
+              "y": 260,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "GPIO2",
+              "x": -100,
+              "y": 250,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "GPIO3",
+              "x": -100,
+              "y": 240,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "GPIO4",
+              "x": -100,
+              "y": 230,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "GPIO5",
+              "x": -100,
+              "y": 220,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "GPIO6",
+              "x": -100,
+              "y": 210,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "GPIO7",
+              "x": -100,
+              "y": 200,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "GPIO8",
+              "x": -100,
+              "y": 190,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "9",
+              "pinName": "VDD_LP",
+              "x": -100,
+              "y": 180,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "10",
+              "pinName": "GPIO9",
+              "x": -100,
+              "y": 170,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "11",
+              "pinName": "GPIO10",
+              "x": -100,
+              "y": 160,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "12",
+              "pinName": "GPIO11",
+              "x": -100,
+              "y": 150,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "13",
+              "pinName": "GPIO12",
+              "x": -100,
+              "y": 140,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "14",
+              "pinName": "GPIO13",
+              "x": -100,
+              "y": 130,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "15",
+              "pinName": "GPIO14",
+              "x": -100,
+              "y": 120,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "16",
+              "pinName": "GPIO15",
+              "x": -100,
+              "y": 110,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "17",
+              "pinName": "GPIO16",
+              "x": -100,
+              "y": 100,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "18",
+              "pinName": "GPIO17",
+              "x": -100,
+              "y": 90,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "19",
+              "pinName": "GPIO18",
+              "x": -100,
+              "y": 80,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "20",
+              "pinName": "GPIO19",
+              "x": -100,
+              "y": 70,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "21",
+              "pinName": "VDD_IO_0",
+              "x": -100,
+              "y": 60,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "22",
+              "pinName": "GPIO20",
+              "x": -100,
+              "y": 50,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "23",
+              "pinName": "GPIO21",
+              "x": -100,
+              "y": 40,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "24",
+              "pinName": "GPIO22",
+              "x": -100,
+              "y": 30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "25",
+              "pinName": "GPIO23",
+              "x": -100,
+              "y": 20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "26",
+              "pinName": "VDD_HP_0",
+              "x": -100,
+              "y": 10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "27",
+              "pinName": "FLASH_CS",
+              "x": -100,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "28",
+              "pinName": "FLASH_Q",
+              "x": -100,
+              "y": -10,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "29",
+              "pinName": "FLASH_WP",
+              "x": -100,
+              "y": -20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "30",
+              "pinName": "VDD_FLASHIO",
+              "x": -100,
+              "y": -30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "31",
+              "pinName": "FLASH_HOLD",
+              "x": -100,
+              "y": -40,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "32",
+              "pinName": "FLASH_CK",
+              "x": -100,
+              "y": -50,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "33",
+              "pinName": "FLASH_D",
+              "x": -100,
+              "y": -60,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "34",
+              "pinName": "DSI_REXT",
+              "x": -100,
+              "y": -70,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "35",
+              "pinName": "DSI_DATAP1",
+              "x": -100,
+              "y": -80,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "36",
+              "pinName": "DSI_DATAN1",
+              "x": -100,
+              "y": -90,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "37",
+              "pinName": "DSI_CLKN",
+              "x": -100,
+              "y": -100,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "38",
+              "pinName": "DSI_CLKP",
+              "x": -100,
+              "y": -110,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "39",
+              "pinName": "DSI_DATAP0",
+              "x": -100,
+              "y": -120,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "40",
+              "pinName": "DSI_DATAN0",
+              "x": -100,
+              "y": -130,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "41",
+              "pinName": "VDD_MIPI_DPHY",
+              "x": -100,
+              "y": -140,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "42",
+              "pinName": "CSI_DATAN0",
+              "x": -100,
+              "y": -150,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "43",
+              "pinName": "CSI_DATAP0",
+              "x": -100,
+              "y": -160,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "44",
+              "pinName": "CSI_CLKP",
+              "x": -100,
+              "y": -170,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "45",
+              "pinName": "CSI_CLKN",
+              "x": -100,
+              "y": -180,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "46",
+              "pinName": "CSI_DATAN1",
+              "x": -100,
+              "y": -190,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "47",
+              "pinName": "CSI_DATAP1",
+              "x": -100,
+              "y": -200,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "48",
+              "pinName": "CSI_REXT",
+              "x": -100,
+              "y": -210,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "49",
+              "pinName": "USB_DM",
+              "x": -100,
+              "y": -220,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "50",
+              "pinName": "USB_DP",
+              "x": -100,
+              "y": -230,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "51",
+              "pinName": "VDD_USBPHY",
+              "x": -100,
+              "y": -240,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "52",
+              "pinName": "GPIO24",
+              "x": -100,
+              "y": -250,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "53",
+              "pinName": "GPIO25",
+              "x": -100,
+              "y": -260,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "54",
+              "pinName": "VDD_HP_1",
+              "x": 100,
+              "y": -255,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "55",
+              "pinName": "GPIO26",
+              "x": 100,
+              "y": -245,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "56",
+              "pinName": "GPIO27",
+              "x": 100,
+              "y": -235,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "57",
+              "pinName": "GPIO28",
+              "x": 100,
+              "y": -225,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "58",
+              "pinName": "GPIO29",
+              "x": 100,
+              "y": -215,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "59",
+              "pinName": "VDD_PSRAM_0",
+              "x": 100,
+              "y": -205,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "60",
+              "pinName": "GPIO30",
+              "x": 100,
+              "y": -195,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "61",
+              "pinName": "GPIO31",
+              "x": 100,
+              "y": -185,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "62",
+              "pinName": "VDD_IO_4",
+              "x": 100,
+              "y": -175,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "63",
+              "pinName": "GPIO32",
+              "x": 100,
+              "y": -165,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "64",
+              "pinName": "GPIO33",
+              "x": 100,
+              "y": -155,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "65",
+              "pinName": "GPIO34",
+              "x": 100,
+              "y": -145,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "66",
+              "pinName": "GPIO35",
+              "x": 100,
+              "y": -135,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "67",
+              "pinName": "VDD_PSRAM_1",
+              "x": 100,
+              "y": -125,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "68",
+              "pinName": "GPIO36",
+              "x": 100,
+              "y": -115,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "69",
+              "pinName": "GPIO37",
+              "x": 100,
+              "y": -105,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "70",
+              "pinName": "GPIO38",
+              "x": 100,
+              "y": -95,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "71",
+              "pinName": "VDDO_FLASH",
+              "x": 100,
+              "y": -85,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "72",
+              "pinName": "VDDO_PSRAM",
+              "x": 100,
+              "y": -75,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "73",
+              "pinName": "VDDO_3",
+              "x": 100,
+              "y": -65,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "74",
+              "pinName": "VDDO_4",
+              "x": 100,
+              "y": -55,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "75",
+              "pinName": "VDD_LDO",
+              "x": 100,
+              "y": -45,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "76",
+              "pinName": "VDD_HP_2",
+              "x": 100,
+              "y": -35,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "77",
+              "pinName": "VDD_DCDCC",
+              "x": 100,
+              "y": -25,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "78",
+              "pinName": "FB_DCDC",
+              "x": 100,
+              "y": -15,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "79",
+              "pinName": "EN_DCDC",
+              "x": 100,
+              "y": -5,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "80",
+              "pinName": "GPIO39",
+              "x": 100,
+              "y": 5,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "81",
+              "pinName": "GPIO40",
+              "x": 100,
+              "y": 15,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "82",
+              "pinName": "GPIO41",
+              "x": 100,
+              "y": 25,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "83",
+              "pinName": "GPIO42",
+              "x": 100,
+              "y": 35,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "84",
+              "pinName": "GPIO43",
+              "x": 100,
+              "y": 45,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "85",
+              "pinName": "VDD_IO_5",
+              "x": 100,
+              "y": 55,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "86",
+              "pinName": "GPIO44",
+              "x": 100,
+              "y": 65,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "87",
+              "pinName": "GPIO45",
+              "x": 100,
+              "y": 75,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "88",
+              "pinName": "GPIO46",
+              "x": 100,
+              "y": 85,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "89",
+              "pinName": "GPIO47",
+              "x": 100,
+              "y": 95,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "90",
+              "pinName": "GPIO48",
+              "x": 100,
+              "y": 105,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "91",
+              "pinName": "VDD_HP_3",
+              "x": 100,
+              "y": 115,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "92",
+              "pinName": "GPIO49",
+              "x": 100,
+              "y": 125,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "93",
+              "pinName": "GPIO50",
+              "x": 100,
+              "y": 135,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "94",
+              "pinName": "GPIO51",
+              "x": 100,
+              "y": 145,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "95",
+              "pinName": "GPIO52",
+              "x": 100,
+              "y": 155,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "96",
+              "pinName": "VDD_IO_6",
+              "x": 100,
+              "y": 165,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "97",
+              "pinName": "GPIO53",
+              "x": 100,
+              "y": 175,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "98",
+              "pinName": "GPIO54",
+              "x": 100,
+              "y": 185,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "99",
+              "pinName": "XTAL_N",
+              "x": 100,
+              "y": 195,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "100",
+              "pinName": "XTAL_P",
+              "x": 100,
+              "y": 205,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "101",
+              "pinName": "VDD_ANA",
+              "x": 100,
+              "y": 215,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "102",
+              "pinName": "VDD_BAT",
+              "x": 100,
+              "y": 225,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "103",
+              "pinName": "CHIP_PU",
+              "x": 100,
+              "y": 235,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "104",
+              "pinName": "GPIO0",
+              "x": 100,
+              "y": 245,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "105",
+              "pinName": "GND",
+              "x": 100,
+              "y": 255,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            84,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525233602",
+        "editVersion": "4.1.128",
+        "sourceSha256": "874b4824de53d07c1f6495e28f818e48aecaefe17e030b76440ad32e8ee2faf5",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "f281e17c4f5e4a25850f645f5f12102b",
+        "footprintUuid": "7b6390ec700e411098cc97828282ffba"
+      }
+    },
+    "C7519": {
+      "code": "C7519",
+      "model": "USBLC6-2SC6_C7519",
+      "supplier": "C7519",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "deviceUuid": "41567551402d47e3a0236ab3d895b322",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "USBLC6-2SC6.1",
+          "bbox": {
+            "minX": -45.5,
+            "minY": -50,
+            "maxX": 45.5,
+            "maxY": 50
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "1",
+              "x": -65,
+              "y": 30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "2",
+              "x": -65,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "3",
+              "x": -65,
+              "y": -30,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "4",
+              "x": 65,
+              "y": -30,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "5",
+              "x": 65,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "6",
+              "x": 65,
+              "y": 30,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            102,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525305575",
+        "editVersion": "4.1.128",
+        "sourceSha256": "fa44e8849dc962e0ec09c5cd9abaad311629e8db7e4991386b631a245c169425",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "0f94f580b82e472f955382ed98bcde1a",
+        "footprintUuid": "3c60dc918974420eb4105dc403eb98d3"
+      }
+    },
+    "C97521": {
+      "code": "C97521",
+      "model": "W25Q128JVSIQ",
+      "supplier": "C97521",
+      "footprint": "SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL",
+      "deviceUuid": "fbdc8044d4b74ca5bf582d0db61383af",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "W25Q128JVSIQTR.1",
+          "bbox": {
+            "minX": -40,
+            "minY": -27,
+            "maxX": 40,
+            "maxY": 27
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "CS#",
+              "x": -50,
+              "y": 15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "DO",
+              "x": -50,
+              "y": 5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "IO2",
+              "x": -50,
+              "y": -5,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "GND",
+              "x": -50,
+              "y": -15,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "DI",
+              "x": 50,
+              "y": -15,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "CLK",
+              "x": 50,
+              "y": -5,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "IO3",
+              "x": 50,
+              "y": 5,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "VCC",
+              "x": 50,
+              "y": 15,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            72,
+            8
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797525302519",
+        "editVersion": "4.1.128",
+        "sourceSha256": "453eff71a85938528f98511304d4d3047a9677c565e607b5aa012a29beed8468",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "72cfb7a5f53c4d968f75786b530c12c1",
+        "footprintUuid": "6d483e710cad491795538023d8895be1"
+      }
+    },
+    "TPS62162DSGR": {
+      "code": "TPS62162DSGR",
+      "model": "TPS62162DSGR",
+      "supplier": "C40256",
+      "footprint": "WSON-8_L2.0-W2.0-P0.50-TL-EP",
+      "deviceUuid": "85d142ad10984103946825ff0d246556",
+      "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+      "value": "",
+      "kind": "IC",
+      "units": [
+        {
+          "unit": "TPS62162DSG.1",
+          "bbox": {
+            "minX": -30,
+            "minY": -50,
+            "maxX": 30,
+            "maxY": 50
+          },
+          "pins": [
+            {
+              "pinNumber": "1",
+              "pinName": "PGND",
+              "x": 50,
+              "y": 40,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "2",
+              "pinName": "VIN",
+              "x": -50,
+              "y": -40,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "3",
+              "pinName": "EN",
+              "x": -50,
+              "y": -20,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "4",
+              "pinName": "AGND",
+              "x": 50,
+              "y": 30,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "5",
+              "pinName": "FB",
+              "x": 50,
+              "y": 0,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "6",
+              "pinName": "VOS",
+              "x": 50,
+              "y": -20,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "7",
+              "pinName": "SW",
+              "x": 50,
+              "y": -40,
+              "rotation": 0
+            },
+            {
+              "pinNumber": "8",
+              "pinName": "PG",
+              "x": -50,
+              "y": 0,
+              "rotation": 180
+            },
+            {
+              "pinNumber": "9",
+              "pinName": "EP",
+              "x": 50,
+              "y": 20,
+              "rotation": 0
+            }
+          ],
+          "nameSize": [
+            78,
+            12
+          ]
+        }
+      ],
+      "placement": "source-only",
+      "provenance": {
+        "symbolVersion": "1797520280131",
+        "editVersion": "4.1.128",
+        "sourceSha256": "b7960cf98351868663249bff21eb80d797e6101bf7d1a607a084cad08768d868",
+        "labelGeometry": "estimated; confirm rendered extents before live application",
+        "symbolUuid": "9e8fb19e471f4ca79287eaa308afdba6",
+        "symbolLibraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "footprintUuid": "ff1b854294ea4ce0976b7b0bdcaf3ea1",
+        "footprintLibraryUuid": "0819f05c4eef4c71ace90d822a990e87"
+      }
+    }
+  }
+}
